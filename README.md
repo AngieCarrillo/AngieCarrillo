@@ -15,7 +15,8 @@
 ## What I'm Building
 
 - 🧠 **[Timefull](https://timefull.ai)**— AI startup. Building in public.
-- 🌐 **[iAngie](https://iangie.com)** — My personal brand and framework for fundraising.
+- 🌐 **[iAngie](https://iangie.com)** — My personal brand
+- 💵 **[Miss Angel Investor}(https://missangelinvestor.com)** - My framework for fundraising.
 
 ## Background
 
